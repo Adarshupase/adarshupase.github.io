@@ -1,8 +1,8 @@
 ```c
-struct endian
+union endian
 {
    unsigned short _short;
-   union {
+   struct {
      unsigned char a;
      unsigned char b;
    } bytes;
