@@ -10,9 +10,9 @@ struct endian
 int main()
 {
     struct endian _endian;
-    endian._short = 0x1234;
-    printf("%02x ", endian.bytes.a);
-    printf("%02x\n", endian.bytes.b);
+    _endian._short = 0x1234;
+    printf("%02x ", _endian.bytes.a);
+    printf("%02x\n", _endian.bytes.b);
     return 0;
 }
 
