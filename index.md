@@ -9,7 +9,8 @@ I'm interested in programming and math.
 
 Some of my favorite quotes from Terry.
 
-![Terry](images/terry_bird_quote.jpg)
+- ![Terry](images/terry_bird_quote.jpg)
+- [Terry on simplicity](https://youtu.be/wiLrTQHqvsM?si=Pa3vPQ9Mpa92btw-)
 
 ## Blogs
 - [Memes and random() images](/memes_and_images)
