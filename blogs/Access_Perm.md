@@ -10,7 +10,7 @@ you can then use to read/write to your file.
 Let's take an example. 
 I want to create a file named SECRET_FILE to store some secret data (well if they break RSA nothing
 is safe so, No point in encrypting)
-So as a certified cnile i use `man open`. and without much reading I see O_CREAT flag is used 
+So as a certified cnile i use `man open`. and without much reading I see `O_CREAT` flag is used 
 to create files if they don't exist. 
 ```c
 /*
