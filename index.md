@@ -16,5 +16,6 @@ Some of my favorite quotes from Terry.
 ## Blogs
 - [Memes and random() images](/memes_and_images)
 - [Simple C program to check endianness of your machine](/blogs/Endianness.md)
+- [Why I can't open the file I just created](/blogs/Access_Perm.md)
 
 what does *mnap(2)* mean ? It's just like *mmap(2)* system call but it's for taking nap's instead of mapping memory.
