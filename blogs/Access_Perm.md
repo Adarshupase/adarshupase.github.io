@@ -56,8 +56,12 @@ adarshsu@ubuntu:~/open_example$
 ```
 Let's read the permission 
 USER : r (read only) S (setuid bit - Ignore it for now) 
+
 GROUP  x (execute)
+
 OTHERS: T (No idea) 
 
-Now this happened because C is a old boomer language. 
+Now this happened because open call expects additional file creation flags if we are using O_CREAT now this should be the 3rd argument to our function which we didn't supply C being C does what it's specified 
+to do it takes that third input from whatever the ABI designer decided. 
+So on my machine this argument is supplied from the rdx register. 
 
