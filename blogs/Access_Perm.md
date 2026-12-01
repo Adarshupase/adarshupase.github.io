@@ -13,31 +13,51 @@ is safe so, No point in encrypting)
 So as a certified cnile i use `man open`. and without much reading I see `O_CREAT` flag is used 
 to create files if they don't exist. 
 ```c
-/*
-Headers
-*/
+#include <sys/stat.h>
+#include <fcntl.h>
+#include <sys/types.h>
+#include <stdio.h>
+#include <stdlib.h>
+
 
 int main()
 {
     int fd;
-    const chat *fileName = "SECRET_FILE";
+    const char *fileName = "SECRET_FILE";
     fd = open(fileName, O_CREAT);
     if (fd == -1) {
-      perror("open");
-      exit(1);
+        perror("open");
+        exit(1);
     }
-    printf(%d\n", fd);
+    printf("%d\n", fd);
     return 0;
 }
-
 ```
 Now if i run it I get 
 
 `3`
 
 (0 for stdin, 1 for stdout, 2 for stderr) now the
-remaining least number is 3 so we get 3 well that worked perfectly.
+the smallest number after 2 is 3 so we get 3 for the file descriptor well that worked perfectly.
 
-Let's open the file in vim and start typing secret stuff.
+Let's write some stuff into this file .
+```bash
+adarshsu@ubuntu:~/open_example$ echo "SUPER_SECRET_STUFF" > SECRET_FILE
+-bash: SECRET_FILE: Permission denied
+adarshsu@ubuntu:~/open_example$
+```
 
+Oh Wait, Wait what happened i just created the file with no errors why i'm getting permission denied. Let's see what permission out file has. 
+
+```bash
+adarshsu@ubuntu:~/open_example$ ls -l SECRET_FILE
+-r-Sr-x--T 1 adarshsu adarshsu 0 Dec  1 23:46 SECRET_FILE
+adarshsu@ubuntu:~/open_example$
+```
+Let's read the permission 
+USER : r (read only) S (setuid bit - Ignore it for now) 
+GROUP  x (execute)
+OTHERS: T (No idea) 
+
+Now this happened because C is a old boomer language. 
 
