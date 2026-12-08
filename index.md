@@ -1,21 +1,194 @@
+<html>
+  <b>
+    
+Albanian	Mbaroi	
 
-![Pepe](images/917995fcff23554d0cb0959dac27ec3c.jpg)
+Basque	Bukatu da	
 
-I completed my B.Tech in Computer Science from PES University this year.
-I worked as an intern and now as a full time employee in HPE Networking.
-For the past 8 months I've been working on Junos OS which is a networking operating system running on many juniper devices. it was derived from FreeBSD.
+Belarusian	Усё скончылася
 
-I'm interested in programming and math.
+Bosnian	Gotovo je	
 
-Some of my favorite quotes from Terry.
+Bulgarian	Свърши 
 
-- Terry on bird
-  ![Terry](images/terry_bird_quote.jpg)
-- [Terry on simplicity](https://youtu.be/wiLrTQHqvsM?si=Pa3vPQ9Mpa92btw-)
+Catalan	S'ha acabat	
 
-## Blogs
-- [Memes and random() images](/memes_and_images)
-- [Simple C program to check endianness of your machine](/blogs/Endianness.md)
-- [Why I can't write to the file I just created ?](/blogs/Access_Perm.md)
+Corsican	Hè finitu	
 
-what does *mnap(2)* mean ? It's just like *mmap(2)* system call but it's for taking nap's instead of mapping memory.
+Croatian	Gotovo je	
+
+Czech	To je u konce	
+
+Danish	Det er forbi	
+
+Dutch	Het is gedaan	
+
+Estonian	See on läbi	
+
+Finnish	Se on ohi	
+
+French	C'est fini
+
+Frisian	It is foarby
+
+Galician	Rematou	
+
+German	Es ist vorbei
+
+Greek	Τελείωσε
+
+Hungarian	Vége	
+
+Icelandic	Það er búið	
+
+Irish	Tá sé thart	
+
+Italian	È finita	
+
+Latvian	Tas ir beidzies	
+
+Lithuanian	Baigta	
+
+Luxembourgish	Et ass eriwwer
+
+Macedonian	Готово е 
+
+Maltese	Huwa spiċċa	
+
+Norwegian	Det er over	
+
+Polish	To koniec	
+
+Portuguese	Acabou	
+
+Romanian	S-a terminat	
+
+Russian	Все кончено 
+
+Scots Gaelic	Tha e seachad	
+
+Serbian	Готово је 
+
+Slovak	Je koniec	
+
+Slovenian	Konec je
+
+Spanish	Está terminado	
+
+Swedish	Det är över	
+
+Tatar	Бу бетте	
+
+Ukrainian	Це кінець 
+
+Welsh	Mae ar ben	
+
+Yiddish	עס איז איבער 
+
+menian	Ավարտվել է 
+
+Azerbaijani	Bitdi	
+
+Bengali	এটা শেষ 
+
+Chinese Simplified	结束了 
+
+Chinese Traditional	結束了 
+
+Georgian	დასრულდა 
+
+Gujarati	તે સમાપ્ત થઈ ગયું છે 
+
+Hindi	यह खत्म हो गया है 
+
+Hmong	Nws dhau lawm	
+
+Japanese	それは終わった	
+
+Kannada	ಎಲ್ಲಾ ಮುಗಿಯಿತು
+
+Kazakh	Бітті
+
+Khmer	វាចប់ហើយ	
+
+Korean	끝났다 
+
+Kyrgyz	Бүттү 
+
+Lao	ມັນຈົບແລ້ວ 
+
+Malayalam	അത് കഴിഞ്ഞു 
+
+Marathi	हे समाप्त झाले आहे
+
+Mongolian	Дууслаа 
+
+Myanmar (Burmese)	ပြီးပြီ။ 
+
+Nepali	सकियाे 
+
+Odia	ଏହା ସମାପ୍ତ ହୋଇଛି |	
+
+Pashto	دا ختم شو	
+Punjabi	ਇਹ ਖਤਮ ਹੋ ਗਿਆ ਹੈ
+
+Sindhi	اهو ختم ٿي چڪو آهي	
+
+Sinhala	එය අවසන්
+
+Tajik	Тамом шуд	
+
+Tamil	அது முடிந்துவிட்டது 
+
+Telugu	ఇది అయిపొయింది 
+
+Thai	มันจบแล้ว	
+
+Turkish	Bitti	
+
+Turkmen	Bu gutardy	
+
+Urdu	یہ ختم ہو گیا ہے	
+
+Uyghur	ئۇ تۈگىدى	
+
+Uzbek	Hammasi tugadi	
+
+Vietnamese	Kết thúc rồi
+
+Arabic	انتهى 
+
+Hebrew	זה נגמר	
+
+Kurdish (Kurmanji)	Ew qediya	
+
+Persian	تمام شد
+
+Afrikaans	Dit is verby	
+
+Amharic	አልቋል 
+
+Chichewa	Zatha
+
+Hausa	Ya kare	
+
+Igbo	Ọ gwụla	
+
+Kinyarwanda	Byararangiye	
+
+Sesotho	Ho felile	
+
+Shona	Zvapera	
+
+Somali	Way dhamaatay	
+
+Swahili	Imekwisha
+
+Xhosa	Iphelile	
+
+Yoruba	O ti pari	
+
+Zulu	Kuphelile
+
+  </b>
+</html>
